@@ -82,7 +82,7 @@ Estos son algunos de los plugins integrados en la app:
     Ubica el repositorio en bitbucket
 
    ```sh
-   git clone 
+   git clone https://github.com/edwardscrints/ElevenStore.git
    cd E11StoreApp
    ```
 
