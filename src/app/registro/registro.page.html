@@ -1,6 +1,5 @@
 <ion-header>
   <ion-toolbar class="custom-toolbar">
-    <ion-title class="ion-text-center">E11evenStore | Registro</ion-title>
   </ion-toolbar>
 </ion-header>
 
@@ -10,9 +9,9 @@
   <div #formContainer class="form-container">
     <ion-card class="registro-card">
       <ion-card-header>
-        <ion-card-title class="titulo">Regístrate</ion-card-title>
+        <ion-card-title class="titulo">Por única vez</ion-card-title>
         <ion-card-subtitle class="subtitulo">Ingresa tus datos</ion-card-subtitle>
-        <ion-button fill="clear" class="btn-volver" (click)="volver()">Volver al login</ion-button>
+        
       </ion-card-header>
 
       <ion-card-content>
@@ -75,8 +74,8 @@
               <!-- Comuna -->
               <ion-col size="12" size-md="6">
                 <ion-item>
-                  <ion-label position="stacked">Comuna</ion-label>
-                  <ion-input formControlName="comuna" placeholder="Ingresa tu comuna"></ion-input>
+                  <ion-label position="stacked">Localidad ó Barrio</ion-label>
+                  <ion-input formControlName="comuna" placeholder="Ingresa tu localidad o barrio"></ion-input>
                 </ion-item>
               </ion-col>
             </ion-row>
@@ -135,7 +134,11 @@
           <div class="botones">
             <ion-button type="button" style="background: #ac4627; color: white;" (click)="limpiar()">Limpiar</ion-button>
             <ion-button type="submit" style="background: #32269c; color: white;">Registrarse</ion-button>
+            
           </div>
+          <ion-card-header>
+            <ion-button type="button" style="background: #ac4627; color: white;" fill="clear" class="btn-volver" (click)="volver()">Volver al login</ion-button>
+          </ion-card-header>
         </form>
       </ion-card-content>
     </ion-card>

@@ -6,7 +6,7 @@ export class MockSessionService {
     return {
       id: 1,
       nombre: 'Admin',
-      correo: 'admin@admin.cl'
+      correo: 'viuterglobal@gmail.com'
     };
   }
 

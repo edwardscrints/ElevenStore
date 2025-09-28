@@ -12,7 +12,7 @@ html, body, ion-app, ion-content {
 
 ion-content {
   --background: transparent !important;
-  background: linear-gradient(to bottom, #6a0dad, #000000); /* Púrpura a negro */
+  background: linear-gradient(to right, #b3171a, #b3171a);
   position: relative;
   height: 100%;
 }
@@ -21,14 +21,14 @@ ion-content {
 /* Encabezado */
 ion-header,
 ion-toolbar.custom-toolbar {
-  --background: #1b1a1a !important;
-  background-color: #1b1a1a !important;
+  --background: #b31719 !important;
+  background-color: #b31719 !important;
   color: #bdbdbd !important;
   --color: #bdbdbd !important;
 }
 
 ion-title {
-  color: #bdbdbd !important;
+  color: #ffffff !important;
   font-weight: 600;
   font-size: 20px;
 }
@@ -41,7 +41,7 @@ ion-title {
   flex-direction: column;
   justify-content: center;
   min-height: 100%;
-  padding: 20px;
+  padding: 25px;
 }
 
 .form-wrapper {
@@ -54,7 +54,7 @@ ion-title {
   width: 100%;
   max-width: 900px;
   margin: 0 auto;
-  padding: 20px;
+  padding: 25px;
 }
 
 /* Tarjeta del formulario */
@@ -63,8 +63,9 @@ ion-title {
   max-width: 900px;
   margin: auto;
   border-radius: 15px;
-  background-color: #090721;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: #2224285c;
+  box-shadow: 0 4px 10px rgba(241, 239, 239, 0.63);
+  padding: 10px;
 }
 
 ion-card-content {
@@ -88,30 +89,33 @@ ion-col {
 
 /* Estilos de los campos */
 ion-item {
-  --background: rgba(255, 255, 255, 0.08);
-  border-radius: 10px;
-  margin-bottom: 15px;
-  text-align: left;
   width: 100%;
+  max-width: 350px;
+  --background: rgba(247, 241, 241, 0.966);
+  border-radius: 10px;
+  margin-bottom: 12px;
+  text-align: left;
+  --color: #110404;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
 }
 
 ion-input {
-  color: #fff;
+  color: #0c0000;
 }
-
 /* Título y subtítulo */
 ion-card-title {
   font-size: 22px;
   font-weight: 600;
   text-align: center;
   margin-bottom: 6px;
-  color: #b696f7;
+  color: #fdfdfc;
 }
+
 
 ion-card-subtitle {
   font-size: 14px;
   text-align: center;
-  color: #aeabdd;
+  color: #f7f7f8;
   margin-bottom: 10px;
 }
 
@@ -131,12 +135,11 @@ ion-button {
   --color: #000 !important;
   font-weight: 600;
   border-radius: 10px;
-  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
   letter-spacing: 0.5px;
 }
 
 ion-button[color="light"] {
-  --background: #b3d0f7 !important;
+  --background: #edeff3 !important;
   --color: #333 !important;
 }
 
@@ -155,13 +158,13 @@ ion-button[color="success"] {
   font-weight: bold;
   font-size: 16px;
   text-transform: none;
-  background-color: #381349;
+  background-color: #f3f0f5;
   --padding-start: 0;
   --padding-end: 0;
 }
 
 .btn-volver:hover {
-  color: #b474b1;
+  color: #faf6fa;
 }
 
 /* Validaciones visuales */
@@ -182,3 +185,10 @@ ion-icon {
   margin-left: 5px;
 }
 
+body, ion-content {
+  background: linear-gradient(to bottom, #b31719, #b3171aee) !important;
+}
+
+h1, h2, h3, h4, h5, h6, p, span, ion-label  {
+  color: #0a0909 !important;
+}

@@ -51,7 +51,7 @@ export class StorageService {
         if (!juego.id) juego.id = Date.now() + Math.floor(Math.random() * 1000);
           cart.push(juego);
         await this.storage.set(key, cart);
-           console.log("🛒 Juego agregado al carrito (web)");
+           console.log("🛒 Agregado Corretamente al carrito (web)");
     }
 
 

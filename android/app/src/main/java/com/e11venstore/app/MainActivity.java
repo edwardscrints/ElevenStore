@@ -1,4 +1,4 @@
-package io.ionic.starter;
+package com.e11venstore.app;
 
 import com.getcapacitor.BridgeActivity;
 

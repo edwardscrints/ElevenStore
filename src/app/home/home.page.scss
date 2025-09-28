@@ -1,6 +1,6 @@
 /* Fondo general y estilo básico del contenido */
 .home-background {
-  background: linear-gradient(to right, #2c0a44, #000000);
+  background: linear-gradient(to right, #b31719, #f5f3f3);
   color: white;
   padding: 1rem;
   padding-top: 80px !important;
@@ -48,11 +48,11 @@ ion-content {
 
 /* Tarjeta de saludo */
 .saludo-card {
-  background: #160831;
+  background: #edecf0;
   padding: 1rem;
   border-radius: 10px;
   text-align: center;
-  width: 100%;
+  width: 70%;
   max-width: 500px;
   margin-bottom: 1rem;
 }
@@ -80,7 +80,7 @@ ion-card {
   color: white;
   border-radius: 10px;
   text-align: center;
-  background: #1a0e29;
+  background: #eeedf0;
 }
 
 ion-card img {
@@ -103,7 +103,7 @@ ion-card-content {
 
 /* Lista de noticias */
 ion-list ion-item {
-  background: #2c2c54;
+  background: #ededf1;
   margin: 0.5rem 0;
   color: white;
 }

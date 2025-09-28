@@ -1,2 +1,10 @@
 // For information on how to create your own theme, please see:
 // http://ionicframework.com/docs/theming/
+:root {
+  --ion-color-tertiary: #bf2d2dc4; /* Cambia este valor por el color que desees */
+  --ion-color-tertiary-rgb: 191, 45, 45, 196;
+  --ion-color-tertiary-contrast: #fff;
+  --ion-color-tertiary-contrast-rgb: 255,255,255;
+  --ion-color-tertiary-shade: #d12828c4;
+  --ion-color-tertiary-tint: #b31719;
+}

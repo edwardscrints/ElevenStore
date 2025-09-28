@@ -57,9 +57,9 @@ export class UserDataService {
       id: 1,
       nombre: 'Administrador',
       apellidos: 'sistema',
-      correo: 'admin@admin.cl',
+      correo: 'viuterglobal@gmail.com',
       telefono: '123456799',
-      direccion: 'calle falsa 123',
+      direccion: 'Avenida Siempre Viva 744',
       contrasena: '1234'
     };
 
